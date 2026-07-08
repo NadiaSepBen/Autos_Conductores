@@ -1,0 +1,42 @@
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #f8fafc;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+    min-height: 100vh;
+}
+
+.navbar {
+    padding: 0.8rem 0;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.table-responsive {
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.table thead th {
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+}
+
+.alert {
+    border-radius: 0.75rem;
+}
+
+.sticky-top {
+    top: 1rem;
+}
+
+@media (max-width: 768px) {
+    .sticky-top {
+        position: static;
+    }
+}
